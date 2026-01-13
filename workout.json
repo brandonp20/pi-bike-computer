@@ -1,0 +1,35 @@
+{
+    "title": "Interval Training",
+    "intervals": [
+        {
+            "name": "Warm Up",
+            "duration_seconds": 30,
+            "target_speed": 15,
+            "target_cadence": 70
+        },
+        {
+            "name": "Sprint 1",
+            "duration_seconds": 20,
+            "target_speed": 30,
+            "target_cadence": 90
+        },
+        {
+            "name": "Recovery",
+            "duration_seconds": 20,
+            "target_speed": 15,
+            "target_cadence": 60
+        },
+        {
+            "name": "Sprint 2",
+            "duration_seconds": 20,
+            "target_speed": 35,
+            "target_cadence": 100
+        },
+        {
+            "name": "Cool Down",
+            "duration_seconds": 30,
+            "target_speed": 10,
+            "target_cadence": 50
+        }
+    ]
+}
